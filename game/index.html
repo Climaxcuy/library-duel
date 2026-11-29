@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>LIBRARY DUEL — Pustakawan vs Hantu Tinta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #14100b; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(1280px, 100vw);
+    height: min(800px, 100vh);
+    aspect-ratio: 1280 / 800;
+    background: #2b1d12;
+    image-rendering: auto;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" tabindex="0"
+  aria-label="Library Duel: game fighting dua pemain, Pustakawan melawan Hantu Tinta"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
